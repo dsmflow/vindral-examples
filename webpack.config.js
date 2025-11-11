@@ -6,6 +6,7 @@ const pages = [
   "basic",
   "player",
   "player-ima",
+  "player-entitlements",
   "embed",
   "embed-responsive",
   "audio-only",

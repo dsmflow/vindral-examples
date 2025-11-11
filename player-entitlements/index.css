@@ -1,0 +1,128 @@
+#playback-state {
+    display: inline-block;
+    padding: 5px 10px;
+    background: rgb(0, 0, 0);
+    color: white;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+#mainContainer {
+    position: relative;
+    width: 100%;
+    max-width: 1280px;
+    background: black;
+    margin: 20px auto;
+}
+
+#vindral-player,
+#vindral-player canvas,
+#vindral-player video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+.auth-card {
+    background: #f4f5f6;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.auth-card h3 {
+    margin-top: 0;
+}
+
+.auth-card button {
+    margin: 5px 5px 5px 0;
+}
+
+#stream-section {
+    margin: 20px 0;
+}
+
+#stream-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.stream-card {
+    background: #f4f5f6;
+    padding: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.stream-card:hover {
+    border-color: #9b4dca;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stream-card.locked {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.stream-card.locked:hover {
+    transform: none;
+    border-color: transparent;
+}
+
+.stream-card h4 {
+    margin-top: 0;
+    color: #606c76;
+}
+
+.stream-card .stream-tier {
+    display: inline-block;
+    padding: 4px 8px;
+    background: #9b4dca;
+    color: white;
+    border-radius: 4px;
+    font-size: 0.8em;
+    margin-bottom: 10px;
+}
+
+.stream-card .stream-ads {
+    display: inline-block;
+    padding: 4px 8px;
+    background: #f39c12;
+    color: white;
+    border-radius: 4px;
+    font-size: 0.8em;
+    margin-left: 5px;
+}
+
+.stream-card.locked .stream-tier {
+    background: #95a5a6;
+}
+
+.stream-card .lock-icon {
+    font-size: 2em;
+    display: block;
+    margin: 10px 0;
+}
+
+#player-section {
+    margin-top: 30px;
+}
+
+#current-stream-title {
+    color: #606c76;
+}
+
+#user-tier {
+    font-weight: bold;
+    color: #9b4dca;
+}
+
+#user-entitlements {
+    font-style: italic;
+}
